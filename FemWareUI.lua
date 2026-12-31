@@ -5553,7 +5553,6 @@ local Library do
 
                if Window.IsOpen then 
                 Items["Window"].Instance.Visible = true 
-                PlaySound("18129409227", 0.5)
                 Library.Open = true
 
                 -- Анимация выезда снизу
