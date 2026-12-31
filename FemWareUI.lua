@@ -75,15 +75,6 @@ if ShowWarning and MessageBox then
 end
 
 -- ===== FemWare Custom Assets & Sounds =====
-local function PlaySound(soundId, volume)
-    local s = Instance.new("Sound")
-    s.SoundId = "rbxassetid://" .. soundId
-    s.Volume = volume or 0.5
-    s.Parent = game:GetService("SoundService")
-    s:Play()
-    game:GetService("Debris"):AddItem(s, 2)
-end
-
 local function GetCustomAsset(name, url)
     local path = "FemWare/Assets/" .. name
     if not isfolder("FemWare/Assets") then makefolder("FemWare/Assets") end
